@@ -968,6 +968,33 @@ a.proj:hover .thumb .brandlogo{transform:rotate(-8deg) scale(1.05)}
 .thumb.brand-socheko2{background:linear-gradient(150deg,#1C8FA8,#174E5C 80%)!important}
 .thumb.brand-ms{background:linear-gradient(180deg,rgba(179,13,13,.15),rgba(120,10,10,.88)),var(--img) center/cover!important}
 .thumb.brand-bleschu{background:linear-gradient(150deg,#4FA673,#245E3E 85%)!important}
+  /* MINFIE page: company purple theme */
+body[data-page="minfie"]{--teal:#7B2F8F;--teal-soft:#EFE0F4}
+@media (prefers-color-scheme:dark){body[data-page="minfie"]{--teal:#D29BE6;--teal-soft:#3A1F47}}
+body[data-page="minfie"] .aurora i:nth-child(1){background:#D9B3E8}
+body[data-page="minfie"] .aurora i:nth-child(2){background:#B58AE0}
+body[data-page="minfie"] .aurora i:nth-child(3){background:#EBC3EE}
+body[data-page="minfie"] .aurora i:nth-child(4){background:#C9B8F2}
+body[data-page="minfie"] .aurora{animation:mfHue 14s ease-in-out infinite alternate}
+@keyframes mfHue{from{filter:hue-rotate(-22deg) saturate(1)}to{filter:hue-rotate(26deg) saturate(1.25)}}
+@media (prefers-reduced-motion:reduce){body[data-page="minfie"] .aurora{animation:none}}
+body[data-page="minfie"] .talk{background:linear-gradient(135deg,#EBD9F2 0%,#DCD3F2 55%,#F1DDEB 100%)!important}
+@media (prefers-color-scheme:dark){body[data-page="minfie"] .talk{background:linear-gradient(135deg,#2A1738,#231B3A 50%,#33203A)!important}}
+#minfie .reqs{grid-template-columns:repeat(3,1fr)}
+@media (max-width:820px){#minfie .reqs{grid-template-columns:1fr 1fr}}
+@media (max-width:500px){#minfie .reqs{grid-template-columns:1fr}}
+.mf-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;align-items:stretch}
+.mf-card{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:16px;padding:1.4rem;display:flex;flex-direction:column;gap:.6rem}
+.mf-card small{font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.mf-card h3{margin:0;font-size:1.15rem}
+.mf-card p{margin:0}
+.mf-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;margin-top:2rem}
+.mf-stats div{background:var(--teal-soft);border-radius:16px;padding:1.6rem}
+.mf-stats b{display:block;font-family:var(--display);font-size:2.6rem;line-height:1.1;color:var(--teal)}
+.mf-stats span{display:block;margin-top:.4rem}
+@media (max-width:980px){.mf-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.mf-grid,.mf-stats{grid-template-columns:1fr}}
+
 
 .xp-pts b{font-weight:700;color:var(--ink)}
 
@@ -1224,10 +1251,10 @@ body[data-page="fiesta"] .aurora .leaves{opacity:.55;filter:hue-rotate(160deg) s
       <div class="thumb t5 brand-bleschu"><span class="brandlogo" style="background-image:var(--lg-bleschu)"></span><span class="outline">05</span><span class="kind">Bleschu.dk · 2017–2018</span><h3>Organic soapberries</h3></div>
       <div class="body"><p>A farm-to-market business plan: market research, SWOT, a four-step supply chain and a cost model per pack.</p><span class="tags">Business plan / Sourcing / Costing</span></div>
     </a>
-        <div class="proj">
-      <div class="thumb t6" style="background:linear-gradient(160deg,#2f5d50,#1d3b32 75%)"><span class="outline">06</span><span class="kind">BT-Way Oy – MINFIE</span><h3>AI-Assisted Lead Generation Pipeline</h3></div>
+        <a class="proj" href="#minfie">
+      <div class="thumb t6 photo" style="--img:url('Screenshot%202026-12-14%20at%2011.25.27.png')"><span class="outline">06</span><span class="kind">BT-Way Oy – MINFIE</span><h3>AI-Assisted Lead Generation Pipeline</h3></div>
       <div class="body"><p>Thesis project developing an AI-assisted go-to-market pipeline to help BT-Way Oy identify, qualify and reach potential customers for MINFIE.</p><span class="tags">MBA Business Informatics / Metropolia / Ongoing thesis</span></div>
-    </div>
+    </a>
   </div>
 </div>
 
@@ -1447,6 +1474,80 @@ body[data-page="fiesta"] .aurora .leaves{opacity:.55;filter:hue-rotate(160deg) s
   
 </div>
 
+<div class="view" id="minfie">
+  <div class="banner"><div class="wrap page-head"><div><a class="back" href="#projects">← All projects</a><h1>AI-assisted lead generation pipeline</h1><p class="muted">My ongoing thesis project for BT-Way Oy (MINFIE), MBA in Business Informatics at Metropolia.</p></div></div></div>
+
+  <section style="background:var(--surface);border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="chapter">The company</span>
+        <h2>BT-Way Oy and MINFIE</h2>
+        <p class="muted">BT-Way Oy is a Finnish startup that offers an online platform, MINFIE, for tourism, hospitality, recreation and public services. Organisations share information about their services through one link, QR code or NFC tag, so scattered information sits in a single place and is easy for customers to access. Customers do not need to identify themselves, so no personal information of end users is collected.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="chapter">At a glance</span>
+        <h2>From the problem to the impact</h2>
+      </div>
+      <div class="mf-grid">
+        <div class="mf-card"><small>1 · Problem</small><h3>No clear way to reach new customers</h3><p class="muted">The company was having difficulty finding new customers and had no effective, clear way to reach them. Without customers, it cannot earn revenue or grow.</p></div>
+        <div class="mf-card"><small>2 · Objective</small><h3>Develop a customer acquisition process</h3><p class="muted">Develop an AI-assisted, data-driven customer acquisition process that helps the company find suitable businesses, assess their potential customers and contact those that match its target customer profile.</p></div>
+        <div class="mf-card"><small>3 · Outcome</small><h3>An AI-assisted, data-driven process</h3><p class="muted">A customer acquisition process that helps the company find suitable businesses, assess their potential customers and contact those that match its target customer profile.</p></div>
+        <div class="mf-card"><small>4 · Impact</small><h3>Business impact</h3><p class="muted">The company reaches suitable organisations faster, can track how they respond, and gets more sales opportunities and demo bookings.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--surface);border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="chapter">The approach</span>
+        <h2>An AI-assisted, data-driven customer acquisition process</h2>
+        <p class="muted">The aim was a process that helps the company find suitable businesses, assess their potential and contact those that match its target customer profile. This is how I built it.</p>
+      </div>
+      <div class="reqs">
+        <div><h4>1. Current state analysis</h4><p class="muted">I did a current state analysis.</p></div>
+        <div><h4>2. Ideal customer profile and buyer persona</h4><p class="muted">I defined the ideal customer profile and the buyer persona, so it was clear which businesses to look for.</p></div>
+        <div><h4>3. AI tools</h4><p class="muted">I researched and selected the AI tools needed to find businesses that match the profile.</p></div>
+        <div><h4>4. CRM tool</h4><p class="muted">I found a CRM tool to follow up every business found and keep a record of each one.</p></div>
+        <div><h4>5. Manual verification</h4><p class="muted">Every business found with AI was verified manually for 100% accuracy.</p></div>
+        <div><h4>6. Follow-up</h4><p class="muted">We followed up each business found and recorded the follow-up in the CRM.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="chapter">The results</span>
+        <h2>What the process produced</h2>
+      </div>
+      <div class="mf-stats">
+        <div><b>60+</b><span>potential customers found, followed up and recorded in the CRM</span></div>
+        <div><b>100%</b><span>of the businesses found with AI were verified manually for accuracy</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--surface);border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="chapter">Skills with proof</span>
+        <h2>What this project shows</h2>
+      </div>
+      <div class="skills">
+        <div><h4>Market and customer research</h4><p>Current state analysis, ideal customer profile and buyer persona.</p></div>
+        <div><h4>B2B lead generation</h4><p>Found and verified 60+ potential business customers.</p></div>
+        <div><h4>AI tools in sales</h4><p>Researched and selected AI tools for finding suitable businesses.</p></div>
+        <div><h4>CRM and follow-up</h4><p>Followed up each business and kept the records in a CRM.</p></div>
+      </div>
+    </div>
+  </section>
+</div>
 <div class="view" id="fiesta">
   <div class="banner"><div class="wrap page-head"><div><a class="back" href="#projects">← All projects</a><h1>Imperial Fiesta</h1><p class="muted">The college’s biggest day of the year at Imperial (Norvic) Business College, Kathmandu. I led a team of 7 to plan and run it, from stalls and logistics to sponsors, media and guest artists.</p></div>
     <div class="factbox">
@@ -1745,7 +1846,7 @@ showProd(0);
 // Pages: each .view is a page; a #id inside a view opens that page and scrolls to it
 const views=[...document.querySelectorAll('.view')];
 const navLinks=[...document.querySelectorAll('nav.links a')];
-const parentOf={case:'projects',soapberries:'projects',fiesta:'projects'};
+const parentOf={case:'projects',minfie:'projects',soapberries:'projects',fiesta:'projects'};
 function openRole(r,scroll=false){
   const tabs=[...document.querySelectorAll('.xp-track button')];const i=tabs.findIndex(b=>b.dataset.role===r);if(i<0)return;
   tabs.forEach((b,j)=>{b.setAttribute('aria-selected',j===i);b.tabIndex=j===i?0:-1;b.classList.toggle('past',j<i)});
@@ -1763,7 +1864,7 @@ function route(){
   views.forEach(v=>v.classList.toggle('active',v===view));
   const navId=parentOf[view.id]||view.id;
   navLinks.forEach(a=>{if(a.dataset.view===navId)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
-  const label=view.id==='case'?'Case study':view.id==='soapberries'?'Organic soapberries':view.id==='fiesta'?'Imperial Fiesta':(navLinks.find(a=>a.dataset.view===navId)||{}).textContent;
+  const label=view.id==='case'?'Case study':view.id==='minfie'?'AI-assisted lead generation':view.id==='soapberries'?'Organic soapberries':view.id==='fiesta'?'Imperial Fiesta':(navLinks.find(a=>a.dataset.view===navId)||{}).textContent;
   document.title=(view.id==='home'?'':label+' · ')+'Sangam Karki — Business Development & B2B Sales';
   if(el===view)window.scrollTo(0,0);else requestAnimationFrame(()=>el.scrollIntoView());
   
@@ -1826,7 +1927,7 @@ const talkCopy={
  experiences:['From startup to multinational','Want this experience on your team?','Startups, international companies and a busy Finnish store taught me to adapt fast and deliver. Let’s talk about where I can help next.'],
  projects:['Have a challenge like these?','Let’s solve the next one together','Vendor chaos, a new launch or a big event: I enjoy turning messy situations into clear processes. Tell me what your team is working on.'],
  case:['Liked the case study?','Let’s talk about your vendors','If your team works with many suppliers or partners, I’d be glad to share what worked at Socheko.com and what I’d do next time.'],
- fiesta:['Event planning','Planning something big?','Events, launches or campaigns with many moving parts: I like bringing people, partners and logistics together so the day just works.'],
+ minfie:['B2B lead generation','Need help finding the right customers?','Customer profiles, AI tools and a CRM for organised follow-up. Let’s talk about your goals.'], fiesta:['Event planning','Planning something big?','Events, launches or campaigns with many moving parts: I like bringing people, partners and logistics together so the day just works.'],
  soapberries:['From farm to market','Need someone who can build a plan?','Market research, supplier relationships and a clear cost model: I enjoy turning an idea into a business plan that holds up. Let’s talk about yours.'],
  'skills-education':['Skills you need?','Let’s find the right fit','Business development, sales tools like Zoho, and a growing understanding of how IT supports business. Let’s see how that fits your team.']
 };
@@ -1905,6 +2006,7 @@ const layouts={
  experiences:()=>`<div class="c-cards">${card(C.email,'wide')}${card(C.phone)}${card(C.li)}${card(C.cv,'wide')}${card({i:'brief',l:'Most recent role',v:'Customer Service · R-kioski, Espoo (2025)'},'wide')}${card(C.based,'wide')}</div>`,
  projects:()=>`<div class="c-feature"><a class="c-hero" href="${C.live.h}" target="_blank" rel="noopener"><small>SEE THE WORK LIVE</small><b>Interactive Socheko.com case study ↗</b><span>vision-verbatim-vault.lovable.app</span></a><div class="c-row">${pill(C.email)}${pill(C.phone)}${pill(C.li)}${pill(C.cv)}</div></div>`,
  case:()=>layouts.projects(),
+   minfie:()=>`<div class="c-cards">${card(C.email,'wide')}${card(C.li)}${card(C.phone)}${card(C.cv,'wide')}</div>`,
  fiesta:()=>`<div class="c-cards">${card(C.email,'wide')}${card(C.phone)}${card(C.li)}${card({i:'live',l:'Event video',v:'Watch Imperial Fiesta on YouTube',h:'https://www.youtube.com/watch?v=_H69c3cfpUg',x:1},'wide')}${card(C.cv,'wide')}</div>`,
  soapberries:()=>`<div class="c-cards">${card(C.email,'wide')}${card(C.li)}${card(C.phone)}${card(C.cv,'wide')}${card({i:'brief',l:'Related role',v:'Business Counselor, Product Sourcing & Development · Bleschu.dk'},'wide')}</div>`,
  'skills-education':()=>`<div class="c-chips"><div class="c-row">${pill(C.email)}${pill(C.phone)}${pill(C.li)}${pill(C.cv)}</div><div class="facts"><div><small>Languages</small><b>Finnish · English · Nepali · Hindi</b></div><div><small>Tools</small><b>Power BI · Excel · Word · Zoho · Canva</b></div><div><small>Studying</small><b>MBA, Business Informatics · Metropolia UAS</b></div><div><small>Based in</small><b>Espoo, Finland · open to roles across Uusimaa</b></div></div></div>`
